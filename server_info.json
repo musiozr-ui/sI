@@ -10,6 +10,6 @@
   "external_port": 8001,
   "upnp_forwarded": false,
   "connect_url": "http://169.128.116.105:8001/api",
-  "updated_at": "2026-12-20T12:12:47.328845Z",
+  "updated_at": "2026-12-22T09:22:26.740778Z",
   "note": "If upnp_forwarded is false, manually forward 8001/TCP to 169.128.116.105:8001 on the router/firewall."
 }
